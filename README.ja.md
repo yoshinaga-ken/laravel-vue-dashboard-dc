@@ -146,7 +146,6 @@ Laravel と Vue で実装された、📊次元チャートを使用したダッ
     - [💻インターネット利用データ](https://sakanaclub.xsrv.jp/laravel-sports-hp/public/index.php/dashboard-dc-pub?data=test-internet-usage)
     - [📈投資信託データ](https://sakanaclub.xsrv.jp/laravel-sports-hp/public/index.php/dashboard-dc-pub?data=test-investment-trust)
     - [🏥医療調査データ](https://sakanaclub.xsrv.jp/laravel-sports-hp/public/index.php/dashboard-dc-pub?data=test-medical-survey)
-    - [🎬映画興行収入データ](https://sakanaclub.xsrv.jp/laravel-sports-hp/public/index.php/dashboard-dc-pub?data=test-movie-box-office)
     - [🏛️美術館来場者データ](https://sakanaclub.xsrv.jp/laravel-sports-hp/public/index.php/dashboard-dc-pub?data=test-museum-visitor)
     - [📋特許出願データ](https://sakanaclub.xsrv.jp/laravel-sports-hp/public/index.php/dashboard-dc-pub?data=test-patent-application)
     - [🛍️小売調査データ](https://sakanaclub.xsrv.jp/laravel-sports-hp/public/index.php/dashboard-dc-pub?data=test-retail-survey)
@@ -429,5 +428,8 @@ Storybook は <http://localhost:6007/> で実行されます [🚀デモ](https:
 
 ## 関連リポジトリ
 
-- [covid19-dc](https://github.com/yoshinaga-ken/covid19-dc)
+- [📊 Dimensional chart Dashboard library](https://github.com/yoshinaga-ken/dashboard-dc)
+	- 本プロジェクトの`DcChart.vue` コンポーネントを、最新のアーキテクチャでチャートライブラリ化(モノレポ構成・<img src="https://github.com/yoshinaga-ken/dashboard-dc/raw/main/apps/docs/public/img/icon/react-icon.svg" alt="" width="16" height="16" valign="middle"> React | <img src="https://github.com/yoshinaga-ken/dashboard-dc/raw/main/apps/docs/public/img/icon/vue-icon.svg" alt="" width="16" height="16" valign="middle"> Vueをサポート)
+
+- [新型コロナウイルス 感染者状況 多次元チャート](https://github.com/yoshinaga-ken/covid19-dc)
 - [nuxt-ui-pro-dashboard-dc](https://github.com/yoshinaga-ken/nuxt-ui-pro-dashboard-dc)
