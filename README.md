@@ -146,7 +146,6 @@ A template project for an admin panel with a dashboard using 📊dimensional cha
     - [💻Internet Usage Data](https://sakanaclub.xsrv.jp/laravel-sports-hp/public/index.php/dashboard-dc-pub?data=test-internet-usage)
     - [📈Investment Trust Data](https://sakanaclub.xsrv.jp/laravel-sports-hp/public/index.php/dashboard-dc-pub?data=test-investment-trust)
     - [🏥Medical Survey Data](https://sakanaclub.xsrv.jp/laravel-sports-hp/public/index.php/dashboard-dc-pub?data=test-medical-survey)
-    - [🎬Movie Box Office Data](https://sakanaclub.xsrv.jp/laravel-sports-hp/public/index.php/dashboard-dc-pub?data=test-movie-box-office)
     - [🏛️Museum Visitor Data](https://sakanaclub.xsrv.jp/laravel-sports-hp/public/index.php/dashboard-dc-pub?data=test-museum-visitor)
     - [📋Patent Application Data](https://sakanaclub.xsrv.jp/laravel-sports-hp/public/index.php/dashboard-dc-pub?data=test-patent-application)
     - [🛍️Retail Survey Data](https://sakanaclub.xsrv.jp/laravel-sports-hp/public/index.php/dashboard-dc-pub?data=test-retail-survey)
@@ -428,6 +427,8 @@ pnpm build-storybook
 Storybook running on <http://localhost:6007/> [🚀demo](https://sakanaclub.xsrv.jp/laravel-sports-hp/storybook-static/?path=/docs/configure-your-project--docs)
 
 ## Related Repos
+- [📊 Dimensional chart Dashboard library](https://github.com/yoshinaga-ken/dashboard-dc)
+  - Transformed the `DcChart.vue` component from this project into a chart library using a modern architecture (monorepo structure; supports <img src="https://github.com/yoshinaga-ken/dashboard-dc/raw/main/apps/docs/public/img/icon/react-icon.svg" alt="" width="16" height="16" valign="middle"> React and <img src="https://github.com/yoshinaga-ken/dashboard-dc/raw/main/apps/docs/public/img/icon/vue-icon.svg" alt="" width="16" height="16" valign="middle"> Vue).
 
-- [covid19-dc](https://github.com/yoshinaga-ken/covid19-dc)
+- [New coronavirus Infected person multidimensional chart](https://github.com/yoshinaga-ken/covid19-dc)
 - [nuxt-ui-pro-dashboard-dc](https://github.com/yoshinaga-ken/nuxt-ui-pro-dashboard-dc)
